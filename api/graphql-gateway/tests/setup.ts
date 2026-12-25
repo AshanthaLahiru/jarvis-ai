@@ -1,0 +1,2 @@
+process.env.TASK_SERVICE_URL ??= "http://127.0.0.1:4001";
+process.env.PORT ??= "4000";

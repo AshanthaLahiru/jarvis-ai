@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Test and tooling output
+coverage/
+playwright-report/
+test-results/
+.vite/
+
+# Logs and operating-system files
+*.log
+npm-debug.log*
+.DS_Store
